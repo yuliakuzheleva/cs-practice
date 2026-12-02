@@ -28,7 +28,7 @@ bars = ax.bar(courses, students)
 ax.bar_label(bars)
 ax.set_title("Запись на факультативы")
 ax.set_xlabel("Факультатив")
-ax.set_ylabel("Студенты, чел.")
+ax.set_ylabel("Студенты, человек.")
 ax.set_ylim(0, 40)
 save_figure(fig, "02_courses.png")
 
